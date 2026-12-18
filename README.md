@@ -79,14 +79,14 @@ A free API key from Finnhub.io
 
 Run Locally
 Bash
-# 1. Clone the repository
+1. Clone the repository
 git clone [https://github.com/Abosssya/BuySide.git](https://github.com/Abosssya/BuySide.git)
 cd BuySide
 
-# 2. Install dependencies
+2. Install dependencies
 flutter pub get
 
-# 3. Run on an Android Emulator, iOS Simulator, or Desktop
+3. Run on an Android Emulator, iOS Simulator, or Desktop
 flutter run
 API Key Setup
 Launch the app and tap the Settings icon in the top-right corner.
