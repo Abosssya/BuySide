@@ -64,6 +64,11 @@ class _MarketFeedScreenState extends State<MarketFeedScreen> {
         ),
         actions: [
           IconButton(
+            tooltip: 'Scenario Valuation',
+            onPressed: () => Navigator.pushNamed(context, '/valuation'),
+            icon: const Icon(Icons.candlestick_chart_outlined),
+          ),
+          IconButton(
             tooltip: 'Research Journal',
             onPressed: () => Navigator.pushNamed(context, '/journal'),
             icon: Badge(
@@ -225,8 +230,9 @@ class _MarketFeedScreenState extends State<MarketFeedScreen> {
                       label: const Text('Open Settings'),
                     ),
                   OutlinedButton.icon(
-                    onPressed: () =>
-                        context.read<NewsProvider>().fetchNews(forceRefresh: true),
+                    onPressed: () => context
+                        .read<NewsProvider>()
+                        .fetchNews(forceRefresh: true),
                     icon: const Icon(Icons.refresh_rounded),
                     label: const Text('Retry'),
                   ),
